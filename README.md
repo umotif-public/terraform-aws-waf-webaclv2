@@ -2,6 +2,15 @@
 
 # terraform-aws-waf-webaclv2
 
+> [!WARNING]
+> **This module is deprecated and no longer maintained. The repository is archived.**
+>
+> - The last release is **5.1.2**. No further releases, bug fixes, provider upgrades or pull requests will be accepted.
+> - Existing users are not affected: published versions stay available on the [Terraform Registry](https://registry.terraform.io/modules/umotif-public/waf-webaclv2/aws/latest) and via git tags. Keep your version pinned.
+> - The AWS provider constraint is `>= 4.52.0` with no upper bound. If a future provider release breaks this module, pin the provider (for example `~> 5.0`) or fork the module.
+> - For new projects, use the native [`aws_wafv2_web_acl`](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/wafv2_web_acl) resource, or a maintained community module or fork.
+> - You are welcome to fork this repository under its [LICENSE](LICENSE).
+
 Terraform module to configure WAF Web ACL V2 for Application Load Balancer or Cloudfront distribution.
 
 Supported WAF v2 components:
